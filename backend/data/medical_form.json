@@ -1,0 +1,386 @@
+[
+ {
+  "id": "demographics",
+  "title": "Basic Demographics (البيانات الأساسية)",
+  "rows": [
+   {
+    "grid": true,
+    "fields": [
+     {
+      "name": "age",
+      "label": "Age (العمر)",
+      "type": "number",
+      "min": 1,
+      "max": 120,
+      "placeholder": "Enter age in years"
+     },
+     {
+      "name": "biologicalSex",
+      "label": "Biological Sex (الجنس البيولوجي)",
+      "type": "radio",
+      "options": [
+       {
+        "value": "Male",
+        "label": "Male"
+       },
+       {
+        "value": "Female",
+        "label": "Female"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "fields": [
+     {
+      "name": "fitzpatrickSkinType",
+      "label": "Skin Type / Fitzpatrick Scale (نوع البشرة واستجابتها للشمس)",
+      "type": "select",
+      "placeholder": "Select skin type (Fitzpatrick Scale)...",
+      "options": [
+       {
+        "value": "Type I",
+        "label": "Type I: بشرة فاتحة جداً، تحترق دائماً ولا تسمر أبداً."
+       },
+       {
+        "value": "Type II",
+        "label": "Type II: بشرة فاتحة، تحترق بسهولة وتسمر بصعوبة."
+       },
+       {
+        "value": "Type III",
+        "label": "Type III: بشرة متوسطة، تحترق أحياناً وتسمر تدريجياً."
+       },
+       {
+        "value": "Type IV",
+        "label": "Type IV: بشرة قمحية/زيتونية، نادراً ما تحترق وتسمر بسهولة."
+       },
+       {
+        "value": "Type V",
+        "label": "Type V: بشرة بنية، نادراً جداً ما تحترق وتسمر بعمق."
+       },
+       {
+        "value": "Type VI",
+        "label": "Type VI: بشرة داكنة جداً، لا تحترق أبداً."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesion",
+  "title": "Lesion Details (تفاصيل الآفة أو البقعة الجلدية)",
+  "rows": [
+   {
+    "grid": true,
+    "fields": [
+     {
+      "name": "anatomicalLocation",
+      "label": "Anatomical Location (مكان البقعة في الجسم)",
+      "type": "select",
+      "placeholder": "Select body location...",
+      "options": [
+       {
+        "value": "Head & Neck",
+        "label": "الوجه / الرأس والرقبة (Head & Neck)"
+       },
+       {
+        "value": "Chest & Abdomen",
+        "label": "الصدر / البطن (Chest & Abdomen)"
+       },
+       {
+        "value": "Back",
+        "label": "الظهر (Back)"
+       },
+       {
+        "value": "Arms & Hands",
+        "label": "الذراعان / اليدان (Arms & Hands)"
+       },
+       {
+        "value": "Legs & Feet",
+        "label": "الساقان / القدمان (Legs & Feet)"
+       },
+       {
+        "value": "Palms / Soles / Nails",
+        "label": "أماكن أخرى / أظافر / راحة اليد أو باطن القدم (Palms / Soles / Nails)"
+       }
+      ]
+     },
+     {
+      "name": "duration",
+      "label": "Duration / When did it first appear? (مدة ظهور البقعة)",
+      "type": "select",
+      "placeholder": "Select duration...",
+      "options": [
+       {
+        "value": "Less than 1 month",
+        "label": "أقل من شهر (Less than 1 month)"
+       },
+       {
+        "value": "1–6 months",
+        "label": "من 1 إلى 6 أشهر (1–6 months)"
+       },
+       {
+        "value": "6–12 months",
+        "label": "من 6 أشهر إلى سنة (6–12 months)"
+       },
+       {
+        "value": "More than 1 year",
+        "label": "أكثر من سنة (More than 1 year)"
+       },
+       {
+        "value": "Since birth / childhood",
+        "label": "موجودة منذ الولادة / الطفولة (Since birth / childhood)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "fields": [
+     {
+      "name": "approximateSize",
+      "label": "Approximate Size (الحجم التقريبي)",
+      "type": "radio",
+      "options": [
+       {
+        "value": "< 6 mm",
+        "label": "أقل من 6 مم (أصغر من ممحاة القلم الرصاص)"
+       },
+       {
+        "value": "> 6 mm",
+        "label": "أكبر من 6 مم"
+       },
+       {
+        "value": "Not sure",
+        "label": "غير متأكد (Not sure)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "evolution",
+  "title": "Evolution & Symptoms - ABCDE (التغيرات والأعراض)",
+  "rows": [
+   {
+    "fields": [
+     {
+      "name": "recentChanges",
+      "label": "Recent Changes (التغيرات الملحوظة مؤخراً)",
+      "type": "checkbox",
+      "options": [
+       {
+        "value": "Size increased",
+        "label": "زادت في الحجم أو القطر (Size increased)"
+       },
+       {
+        "value": "Shape changed / Asymmetry",
+        "label": "تغير شكلها أو أصبحت غير متماثلة (Shape changed / Asymmetry)"
+       },
+       {
+        "value": "Color changed / Multiple colors",
+        "label": "تغير لونها أو ظهر فيها أكثر من لون (Color changed / Multiple colors)"
+       },
+       {
+        "value": "Elevation / Texture changed",
+        "label": "ارتفعت عن سطح الجلد أو تغير ملمسها (Elevation / Texture changed)"
+       },
+       {
+        "value": "No noticeable changes",
+        "label": "لا يوجد تغيير واضح (No noticeable changes)"
+       }
+      ]
+     },
+     {
+      "name": "associatedSymptoms",
+      "label": "Associated Symptoms (الأعراض المصاحبة)",
+      "type": "checkbox",
+      "options": [
+       {
+        "value": "Itching",
+        "label": "حكة (Itching)"
+       },
+       {
+        "value": "Pain / Tenderness",
+        "label": "ألم أو حساسية عند اللمس (Pain / Tenderness)"
+       },
+       {
+        "value": "Bleeding / Oozing",
+        "label": "نزيف أو إفرازات (Bleeding / Oozing)"
+       },
+       {
+        "value": "Crusting / Scaling",
+        "label": "تقشر أو قشرة (Crusting / Scaling)"
+       },
+       {
+        "value": "Non-healing sore",
+        "label": "قرحة لا تلتئم (Non-healing sore)"
+       },
+       {
+        "value": "None",
+        "label": "لا توجد أعراض (None)"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "risk",
+  "title": "Risk Factors & Medical History (عوامل الخطورة والتاريخ الطبي)",
+  "rows": [
+   {
+    "fields": [
+     {
+      "name": "sunExposureLevel",
+      "label": "Sun Exposure Level (مستوى التعرض للشمس)",
+      "type": "radio",
+      "options": [
+       {
+        "value": "Low",
+        "label": "منخفض — معظم الوقت في أماكن مغلقة (Low)"
+       },
+       {
+        "value": "Moderate",
+        "label": "متوسط — تعرض يومي معتدل (Moderate)"
+       },
+       {
+        "value": "High",
+        "label": "مرتفع — عمل خارجي أو تعرض مستمر للشمس (High)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "grid": true,
+    "fields": [
+     {
+      "name": "severeSunburns",
+      "label": "History of Severe Sunburns (حروق شمس شديدة سابقة)",
+      "type": "radio",
+      "options": [
+       {
+        "value": "Yes",
+        "label": "Yes"
+       },
+       {
+        "value": "No",
+        "label": "No"
+       },
+       {
+        "value": "Not sure",
+        "label": "Not sure"
+       }
+      ]
+     },
+     {
+      "name": "tanningBedUse",
+      "label": "Tanning Bed Use (استخدام أجهزة التسمير)",
+      "type": "radio",
+      "options": [
+       {
+        "value": "Yes",
+        "label": "Yes"
+       },
+       {
+        "value": "No",
+        "label": "No"
+       }
+      ]
+     },
+     {
+      "name": "personalHistorySkinCancer",
+      "label": "Personal History of Skin Cancer (إصابة سابقة بسرطان الجلد)",
+      "type": "radio",
+      "options": [
+       {
+        "value": "Yes",
+        "label": "Yes"
+       },
+       {
+        "value": "No",
+        "label": "No"
+       }
+      ]
+     },
+     {
+      "name": "familyHistorySkinCancer",
+      "label": "Family History of Skin Cancer (تاريخ عائلي في أقارب الدرجة الأولى)",
+      "type": "radio",
+      "options": [
+       {
+        "value": "Yes",
+        "label": "Yes"
+       },
+       {
+        "value": "No",
+        "label": "No"
+       },
+       {
+        "value": "Not sure",
+        "label": "Not sure"
+       }
+      ]
+     },
+     {
+      "name": "highNumberOfMoles",
+      "label": "High Number of Moles (أكثر من 50 شامة)",
+      "type": "radio",
+      "options": [
+       {
+        "value": "Yes",
+        "label": "Yes"
+       },
+       {
+        "value": "No",
+        "label": "No"
+       },
+       {
+        "value": "Not sure",
+        "label": "Not sure"
+       }
+      ]
+     },
+     {
+      "name": "immunosuppression",
+      "label": "Immunosuppression / Medications (ضعف المناعة أو أدوية مثبطة)",
+      "type": "radio",
+      "options": [
+       {
+        "value": "Yes",
+        "label": "Yes"
+       },
+       {
+        "value": "No",
+        "label": "No"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "notes",
+  "title": "Additional Notes (ملاحظات إضافية)",
+  "rows": [
+   {
+    "fields": [
+     {
+      "name": "additionalNotes",
+      "label": "Additional Notes for the Doctor (ملاحظات إضافية للطبيب - اختياري)",
+      "type": "textarea",
+      "placeholder": "مثال: \"ظهرت بعد جرح قديم\" أو \"أستخدم كريمات موضعية حالياً\"..."
+     }
+    ]
+   }
+  ]
+ }
+]
